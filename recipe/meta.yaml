@@ -3,7 +3,7 @@
 
 package:
   name: r-venneuler
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6dc1b3cd3c8a754d9a9a1f28570e40a8a1b486855975e36407be9a76e16449bd
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
